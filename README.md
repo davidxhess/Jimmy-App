@@ -1,6 +1,6 @@
 # Jimmy – eine Pixel-Katze für den Mac
 
-Jimmy wohnt unten auf deinem Bildschirm: Er läuft herum, schläft, sonnt sich, frisst, klettert in sein Bett, springt in Kisten und schnurrt, wenn man ihn mit der Maus streichelt.
+Jimmy wohnt unten auf deinem Bildschirm: Er läuft herum, schläft, sonnt sich, frisst, klettert in sein Bett, springt in Kisten, lässt sich mit einem Katzenwürstchen locken und schnurrt, wenn man ihn mit der Maus streichelt.
 
 ![Jimmy](vorschau.png)
 
@@ -24,7 +24,8 @@ Voraussetzung: macOS 13 oder neuer, Apple Silicon oder Intel.
 - **Mit der Maus über ihn fahren**: Er schnurrt.
 - **Etwa 5 Sekunden hin und her kraulen**: Er fällt um.
 - **Ziehen**: Er lässt sich tragen.
-- **Menü**: füttern, ins Bett, in die Kiste, Größe, Ton, Sprechblasen, Arbeitsmodus, beim Anmelden starten, Beenden.
+- **Katzenwürstchen geben** (Menü): Das Würstchen hängt am Mauszeiger, Jimmy kommt angelaufen und folgt ihm. Tief halten = er schnappt es, etwas höher = er springt, zu hoch = er bettelt.
+- **Menü**: füttern, Katzenwürstchen, ins Bett, in die Kiste, Größe, Ton, Sprechblasen, Arbeitsmodus, beim Anmelden starten, Beenden.
 - **Bett verschieben**: mit gedrückter ⌥-Taste (Option) ziehen.
 
 ## Deinstallieren
